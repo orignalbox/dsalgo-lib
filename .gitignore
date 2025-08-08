@@ -1,0 +1,8 @@
+#compiled object files 
+*.a
+*.o
+*.so
+#Executables
+test_*
+*.exe
+*.swp
